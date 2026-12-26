@@ -8,6 +8,7 @@ AI DISCLAIMER!
 !!This is made for the sober roblox launcher(uses android APK version of roblox) on Linux Mint XCFE (but uses key inputs via python) and may not work on other distros as packages and dependencies may not be supported on your distro!!
 
 ALL OF THE FEATURES IN THIS MACRO:
+
     Anti AFK via L-Alt every ~ 30 seconds.
     
     Auto Routing to eggs(you need to record them first).
